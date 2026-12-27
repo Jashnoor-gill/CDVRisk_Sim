@@ -1,3 +1,8 @@
+> **Credits.** This was a team project for the Multimodal AI Hackathon 2026. The commit history is preserved and
+> shows the original authors (the commits are by Lokesh-102214). It is kept on this profile as part of Jashnoor Singh's
+> portfolio of team work; sole authorship is not claimed. The included dataset is the public Z-Alizadeh Sani
+> heart-disease dataset and remains under its own licence.
+
 # CDVRisk_Sim
 
 Cardiovascular Risk Visualization & Prediction System.
